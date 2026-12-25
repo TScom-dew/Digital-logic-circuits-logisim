@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.1.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.1.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="facing" val="north"/>
+      <a name="fanout" val="4"/>
+      <a name="incoming" val="4"/>
+    </tool>
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="type" val="output"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1">
+    <tool name="Buffer">
+      <a name="facing" val="south"/>
+    </tool>
+    <tool name="XOR Gate">
+      <a name="facing" val="west"/>
+    </tool>
+  </lib>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#Base" name="7">
+    <tool name="Text Tool">
+      <a name="font" val="SansSerif plain 12"/>
+    </tool>
+  </lib>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Menu Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Text Tool">
+      <a name="font" val="SansSerif plain 12"/>
+    </tool>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </tool>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(160,150)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(160,210)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(160,260)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(160,310)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(450,160)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(450,220)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(450,270)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(450,310)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp loc="(350,160)" name="help"/>
+    <wire from="(160,150)" to="(230,150)"/>
+    <wire from="(160,210)" to="(230,210)"/>
+    <wire from="(160,260)" to="(230,260)"/>
+    <wire from="(160,310)" to="(230,310)"/>
+    <wire from="(350,160)" to="(450,160)"/>
+    <wire from="(350,220)" to="(450,220)"/>
+    <wire from="(350,270)" to="(450,270)"/>
+    <wire from="(350,310)" to="(450,310)"/>
+  </circuit>
+  <circuit name="help">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="help"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="238" stroke="#000000" width="121" x="110" y="47"/>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="204" y="248">g0</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="209" y="206">g1</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="212" y="158">g2</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="211" y="99">g3</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="132" y="250">b0</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="130" y="200">b1</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="131" y="147">b2</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="128" y="88">b3</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="15" font-weight="bold" text-anchor="middle" x="147" y="313">Convertere</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="15" font-weight="bold" text-anchor="middle" x="169" y="294">Binary to Gray Code</text>
+      <circ-anchor facing="east" x="230" y="100"/>
+      <circ-port dir="in" pin="110,290" x="110" y="150"/>
+      <circ-port dir="in" pin="130,290" x="110" y="200"/>
+      <circ-port dir="in" pin="150,290" x="110" y="250"/>
+      <circ-port dir="in" pin="90,290" x="110" y="90"/>
+      <circ-port dir="out" pin="510,290" x="230" y="100"/>
+      <circ-port dir="out" pin="530,290" x="230" y="160"/>
+      <circ-port dir="out" pin="550,290" x="230" y="210"/>
+      <circ-port dir="out" pin="570,290" x="230" y="250"/>
+    </appear>
+    <comp lib="0" loc="(110,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(130,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(150,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(510,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(530,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(550,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(570,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(90,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(300,300)" name="Buffer"/>
+    <comp lib="1" loc="(340,340)" name="XOR Gate"/>
+    <comp lib="1" loc="(340,400)" name="XOR Gate"/>
+    <comp lib="1" loc="(340,460)" name="XOR Gate"/>
+    <comp lib="7" loc="(110,265)" name="Text">
+      <a name="text" val="B2"/>
+    </comp>
+    <comp lib="7" loc="(120,240)" name="Text">
+      <a name="text" val="Binary Number"/>
+    </comp>
+    <comp lib="7" loc="(130,265)" name="Text">
+      <a name="text" val="B1"/>
+    </comp>
+    <comp lib="7" loc="(150,265)" name="Text">
+      <a name="text" val="B0"/>
+    </comp>
+    <comp lib="7" loc="(285,240)" name="Text">
+      <a name="text" val="&lt;TO&gt;"/>
+    </comp>
+    <comp lib="7" loc="(315,540)" name="Text">
+      <a name="text" val="Note:- This is a binary number to Gray code conversion."/>
+    </comp>
+    <comp lib="7" loc="(510,265)" name="Text">
+      <a name="text" val="G3"/>
+    </comp>
+    <comp lib="7" loc="(530,260)" name="Text">
+      <a name="text" val="G2"/>
+    </comp>
+    <comp lib="7" loc="(540,235)" name="Text">
+      <a name="text" val="Gray Code"/>
+    </comp>
+    <comp lib="7" loc="(550,260)" name="Text">
+      <a name="text" val="G1"/>
+    </comp>
+    <comp lib="7" loc="(570,260)" name="Text">
+      <a name="text" val="G0"/>
+    </comp>
+    <comp lib="7" loc="(90,265)" name="Text">
+      <a name="text" val="B3"/>
+    </comp>
+    <wire from="(110,290)" to="(110,360)"/>
+    <wire from="(110,360)" to="(110,380)"/>
+    <wire from="(110,360)" to="(280,360)"/>
+    <wire from="(110,380)" to="(280,380)"/>
+    <wire from="(130,290)" to="(130,420)"/>
+    <wire from="(130,420)" to="(130,440)"/>
+    <wire from="(130,420)" to="(280,420)"/>
+    <wire from="(130,440)" to="(280,440)"/>
+    <wire from="(150,290)" to="(150,480)"/>
+    <wire from="(150,480)" to="(280,480)"/>
+    <wire from="(300,300)" to="(510,300)"/>
+    <wire from="(340,340)" to="(530,340)"/>
+    <wire from="(340,400)" to="(550,400)"/>
+    <wire from="(340,460)" to="(570,460)"/>
+    <wire from="(510,290)" to="(510,300)"/>
+    <wire from="(530,290)" to="(530,340)"/>
+    <wire from="(550,290)" to="(550,400)"/>
+    <wire from="(570,290)" to="(570,460)"/>
+    <wire from="(90,290)" to="(90,300)"/>
+    <wire from="(90,300)" to="(280,300)"/>
+    <wire from="(90,300)" to="(90,320)"/>
+    <wire from="(90,320)" to="(280,320)"/>
+  </circuit>
+</project>

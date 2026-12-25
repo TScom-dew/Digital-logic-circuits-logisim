@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.1.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.1.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#Base" name="7">
+    <tool name="Text Tool">
+      <a name="font" val="SansSerif plain 12"/>
+    </tool>
+  </lib>
+  <main name="Half_subtractor_01_9349a62e"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Menu Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Text Tool">
+      <a name="font" val="SansSerif plain 12"/>
+    </tool>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </tool>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(110,140)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputA"/>
+    </comp>
+    <comp lib="0" loc="(110,220)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputB"/>
+    </comp>
+    <comp lib="0" loc="(360,160)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Difference_output"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(360,210)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Carry_output"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp loc="(280,160)" name="Half_subtractor_01_9349a62e"/>
+    <wire from="(110,140)" to="(190,140)"/>
+    <wire from="(110,220)" to="(190,220)"/>
+    <wire from="(280,160)" to="(360,160)"/>
+    <wire from="(280,210)" to="(360,210)"/>
+  </circuit>
+  <circuit name="Half_subtractor_01_9349a62e">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="Half_subtractor_01_9349a62e"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <path d="M170,68 Q177,88 185,68" fill="none" stroke="#808080" stroke-width="2"/>
+      <rect fill="none" height="114" stroke="#000000" width="90" x="130" y="68"/>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="141" y="102">a</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="141" y="155">b</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="184" y="104">Difference</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="193" y="155">Borrow</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="169" y="203">Half subtractor</text>
+      <circ-anchor facing="east" x="220" y="100"/>
+      <circ-port dir="in" pin="250,270" x="130" y="80"/>
+      <circ-port dir="in" pin="250,350" x="130" y="160"/>
+      <circ-port dir="out" pin="660,280" x="220" y="100"/>
+      <circ-port dir="out" pin="660,310" x="220" y="150"/>
+    </appear>
+    <comp lib="0" loc="(250,270)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(250,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(660,280)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(660,310)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(310,320)" name="NOT Gate"/>
+    <comp lib="1" loc="(320,250)" name="NOT Gate"/>
+    <comp lib="1" loc="(440,250)" name="AND Gate"/>
+    <comp lib="1" loc="(440,310)" name="AND Gate"/>
+    <comp lib="1" loc="(440,380)" name="AND Gate"/>
+    <comp lib="1" loc="(570,280)" name="OR Gate"/>
+    <comp lib="7" loc="(215,275)" name="Text">
+      <a name="text" val="A"/>
+    </comp>
+    <comp lib="7" loc="(215,350)" name="Text">
+      <a name="text" val="B"/>
+    </comp>
+    <comp lib="7" loc="(450,240)" name="Text">
+      <a name="text" val="A'B"/>
+    </comp>
+    <comp lib="7" loc="(450,300)" name="Text">
+      <a name="text" val="AB'"/>
+    </comp>
+    <comp lib="7" loc="(455,370)" name="Text">
+      <a name="text" val="AB"/>
+    </comp>
+    <comp lib="7" loc="(595,270)" name="Text">
+      <a name="text" val="A'B + AB'"/>
+    </comp>
+    <comp lib="7" loc="(695,335)" name="Text">
+      <a name="text" val="BORROW"/>
+    </comp>
+    <comp lib="7" loc="(740,275)" name="Text">
+      <a name="text" val="DIFFERENCE"/>
+    </comp>
+    <wire from="(250,270)" to="(270,270)"/>
+    <wire from="(250,350)" to="(260,350)"/>
+    <wire from="(260,320)" to="(260,350)"/>
+    <wire from="(260,320)" to="(280,320)"/>
+    <wire from="(260,350)" to="(360,350)"/>
+    <wire from="(270,250)" to="(270,270)"/>
+    <wire from="(270,250)" to="(290,250)"/>
+    <wire from="(270,270)" to="(350,270)"/>
+    <wire from="(310,320)" to="(370,320)"/>
+    <wire from="(320,250)" to="(380,250)"/>
+    <wire from="(350,270)" to="(350,290)"/>
+    <wire from="(350,290)" to="(390,290)"/>
+    <wire from="(360,270)" to="(360,350)"/>
+    <wire from="(360,270)" to="(390,270)"/>
+    <wire from="(360,350)" to="(360,400)"/>
+    <wire from="(360,400)" to="(390,400)"/>
+    <wire from="(370,320)" to="(370,330)"/>
+    <wire from="(370,330)" to="(390,330)"/>
+    <wire from="(380,230)" to="(380,250)"/>
+    <wire from="(380,230)" to="(390,230)"/>
+    <wire from="(380,250)" to="(380,360)"/>
+    <wire from="(380,360)" to="(390,360)"/>
+    <wire from="(440,250)" to="(470,250)"/>
+    <wire from="(440,310)" to="(480,310)"/>
+    <wire from="(440,380)" to="(600,380)"/>
+    <wire from="(470,250)" to="(470,260)"/>
+    <wire from="(470,260)" to="(520,260)"/>
+    <wire from="(480,300)" to="(480,310)"/>
+    <wire from="(480,300)" to="(520,300)"/>
+    <wire from="(570,280)" to="(660,280)"/>
+    <wire from="(600,310)" to="(600,380)"/>
+    <wire from="(600,310)" to="(660,310)"/>
+  </circuit>
+  <circuit name="Half_subtractor_02">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="Half_subtractor_02"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="128" stroke="#000000" width="80" x="190" y="50"/>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="165" y="78">a</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="161" y="144">b</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="234" y="97">Difference</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="237" y="158">Borrow</text>
+      <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="217" y="198">Half Subtractor</text>
+      <circ-anchor facing="east" x="270" y="100"/>
+      <circ-port dir="in" pin="130,180" x="190" y="80"/>
+      <circ-port dir="in" pin="130,240" x="190" y="150"/>
+      <circ-port dir="out" pin="410,180" x="270" y="100"/>
+      <circ-port dir="out" pin="410,250" x="270" y="160"/>
+    </appear>
+    <comp lib="0" loc="(130,180)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(130,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(410,180)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(410,250)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(210,220)" name="NOT Gate"/>
+    <comp lib="1" loc="(310,250)" name="AND Gate"/>
+    <comp lib="1" loc="(320,180)" name="XOR Gate"/>
+    <comp lib="7" loc="(325,240)" name="Text">
+      <a name="text" val="A'B"/>
+    </comp>
+    <comp lib="7" loc="(355,165)" name="Text">
+      <a name="text" val="A'B + AB'"/>
+    </comp>
+    <comp lib="7" loc="(480,255)" name="Text">
+      <a name="text" val="BORROW"/>
+    </comp>
+    <comp lib="7" loc="(490,185)" name="Text">
+      <a name="text" val="DIFFERENCE"/>
+    </comp>
+    <wire from="(130,180)" to="(160,180)"/>
+    <wire from="(130,240)" to="(170,240)"/>
+    <wire from="(160,180)" to="(160,220)"/>
+    <wire from="(160,180)" to="(240,180)"/>
+    <wire from="(160,220)" to="(180,220)"/>
+    <wire from="(170,200)" to="(170,240)"/>
+    <wire from="(170,200)" to="(260,200)"/>
+    <wire from="(170,240)" to="(170,270)"/>
+    <wire from="(170,270)" to="(260,270)"/>
+    <wire from="(210,220)" to="(220,220)"/>
+    <wire from="(220,220)" to="(220,230)"/>
+    <wire from="(220,230)" to="(260,230)"/>
+    <wire from="(240,160)" to="(240,180)"/>
+    <wire from="(240,160)" to="(260,160)"/>
+    <wire from="(310,250)" to="(410,250)"/>
+    <wire from="(320,180)" to="(410,180)"/>
+  </circuit>
+</project>

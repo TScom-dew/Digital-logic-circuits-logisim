@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.1.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.1.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9">
+    <tool name="Text Tool">
+      <a name="color" val="#283adb"/>
+    </tool>
+  </lib>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool">
+      <a name="color" val="#283adb"/>
+    </tool>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="none" height="40" stroke="#000000" width="220" x="50" y="50"/>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="240,500" x="50" y="100"/>
+      <circ-port dir="in" pin="260,100" x="50" y="60"/>
+      <circ-port dir="in" pin="260,140" x="50" y="70"/>
+      <circ-port dir="in" pin="280,280" x="50" y="80"/>
+      <circ-port dir="in" pin="280,320" x="50" y="90"/>
+      <circ-port dir="out" pin="420,120" x="80" y="60"/>
+      <circ-port dir="out" pin="440,300" x="80" y="70"/>
+      <circ-port dir="out" pin="480,500" x="80" y="80"/>
+    </appear>
+    <comp lib="0" loc="(240,500)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputS"/>
+    </comp>
+    <comp lib="0" loc="(260,100)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputA"/>
+    </comp>
+    <comp lib="0" loc="(260,140)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputB"/>
+    </comp>
+    <comp lib="0" loc="(280,280)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputX"/>
+    </comp>
+    <comp lib="0" loc="(280,320)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputY"/>
+    </comp>
+    <comp lib="0" loc="(420,120)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Output_of_AND_gate"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(440,300)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="output_of_OR_gate"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(480,500)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Output_of_NOT_gate"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(360,120)" name="AND Gate"/>
+    <comp lib="1" loc="(360,500)" name="NOT Gate"/>
+    <comp lib="1" loc="(380,300)" name="OR Gate"/>
+    <comp lib="9" loc="(327,171)" name="Text">
+      <a name="color" val="#283adb"/>
+      <a name="text" val="AND Gate"/>
+    </comp>
+    <comp lib="9" loc="(343,531)" name="Text">
+      <a name="color" val="#283adb"/>
+      <a name="text" val="NOT gate"/>
+    </comp>
+    <comp lib="9" loc="(347,351)" name="Text">
+      <a name="color" val="#283adb"/>
+      <a name="text" val="OR Gate"/>
+    </comp>
+    <wire from="(240,500)" to="(330,500)"/>
+    <wire from="(260,100)" to="(310,100)"/>
+    <wire from="(260,140)" to="(310,140)"/>
+    <wire from="(280,280)" to="(330,280)"/>
+    <wire from="(280,320)" to="(330,320)"/>
+    <wire from="(360,120)" to="(420,120)"/>
+    <wire from="(360,500)" to="(480,500)"/>
+    <wire from="(380,300)" to="(440,300)"/>
+  </circuit>
+</project>

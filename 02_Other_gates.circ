@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.1.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.1.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(260,130)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="inputA2"/>
+    </comp>
+    <comp lib="0" loc="(260,230)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputB1"/>
+    </comp>
+    <comp lib="0" loc="(260,270)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputB2"/>
+    </comp>
+    <comp lib="0" loc="(260,430)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputC1"/>
+    </comp>
+    <comp lib="0" loc="(260,470)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputC2"/>
+    </comp>
+    <comp lib="0" loc="(260,560)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputD1"/>
+    </comp>
+    <comp lib="0" loc="(260,600)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="InputD2"/>
+    </comp>
+    <comp lib="0" loc="(260,90)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="inputA1"/>
+    </comp>
+    <comp lib="0" loc="(510,450)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Output_C"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(510,580)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Output_D"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(520,250)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Output_B"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(530,110)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Output_A"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(380,450)" name="XOR Gate"/>
+    <comp lib="1" loc="(390,580)" name="XNOR Gate"/>
+    <comp lib="1" loc="(410,110)" name="NAND Gate"/>
+    <comp lib="1" loc="(410,250)" name="NOR Gate"/>
+    <comp lib="9" loc="(345,502)" name="Text">
+      <a name="text" val="XOR gate"/>
+    </comp>
+    <comp lib="9" loc="(349,627)" name="Text">
+      <a name="text" val="XNOR gate"/>
+    </comp>
+    <comp lib="9" loc="(371,296)" name="Text">
+      <a name="text" val="NOR gate"/>
+    </comp>
+    <comp lib="9" loc="(379,158)" name="Text">
+      <a name="text" val="NAND gate"/>
+    </comp>
+    <comp lib="9" loc="(525,153)" name="Text">
+      <a name="text" val="(a.b)' = a' + b'"/>
+    </comp>
+    <comp lib="9" loc="(526,295)" name="Text">
+      <a name="text" val="(a+b)' = a' . b'"/>
+    </comp>
+    <comp lib="9" loc="(535,492)" name="Text">
+      <a name="text" val="a XOR b = a'.b + a.b'"/>
+    </comp>
+    <comp lib="9" loc="(556,622)" name="Text">
+      <a name="text" val="a XNOR b = a'.b' + ab"/>
+    </comp>
+    <wire from="(260,130)" to="(350,130)"/>
+    <wire from="(260,230)" to="(350,230)"/>
+    <wire from="(260,270)" to="(350,270)"/>
+    <wire from="(260,430)" to="(320,430)"/>
+    <wire from="(260,470)" to="(320,470)"/>
+    <wire from="(260,560)" to="(320,560)"/>
+    <wire from="(260,600)" to="(320,600)"/>
+    <wire from="(260,90)" to="(350,90)"/>
+    <wire from="(380,450)" to="(510,450)"/>
+    <wire from="(390,580)" to="(510,580)"/>
+    <wire from="(410,110)" to="(530,110)"/>
+    <wire from="(410,250)" to="(520,250)"/>
+  </circuit>
+</project>
