@@ -137,3 +137,26 @@ A comprehensive collection of combinational logic circuits, arithmetic units, co
 * **File:** `BCD to 7 segment display project.circ`
 * **Description:** Drives a 7-segment LED display (`a`–`g`) to render decimal digits `0`–`9` from 4-bit BCD inputs.
 ![BCD to 7-Segment Display](screenshots/13_BCD_to_seven_segment.png)
+
+
+---
+
+---
+
+## Tools & Environment
+* **Simulation Software:** [Logisim-evolution](https://github.com) (`v5.1.0`)
+* **Topics Covered:** Combinational Logic, Arithmetic Circuits, Code Converters, Decoders & Display Drivers
+
+---
+
+## Feedback & Contributions
+If you spot any improvements, alternative gate optimizations, or issues while simulating these circuits, feel free to open an **Issue** or submit a **Pull Request**.
+
+---
+
+## Author
+* **GitHub:** [TScom-dew](https://github.com/TScom-dew)
+* **LinkedIn:** [Ashlok Kumar](https://www.linkedin.com/in/ashlokkumar-dev)
+
+*If you found these circuits helpful for your Digital Logic Design coursework, consider giving this repository a ⭐!*
+
