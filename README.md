@@ -144,7 +144,7 @@ A comprehensive collection of combinational logic circuits, arithmetic units, co
 ---
 
 ## Tools & Environment
-* **Simulation Software:** [Logisim-evolution](https://github.com) (`v5.1.0`)
+* **Simulation Software:** [Logisim-evolution](https://sourceforge.net/projects/logisimevolution) (`v5.1.0`)
 * **Topics Covered:** Combinational Logic, Arithmetic Circuits, Code Converters, Decoders & Display Drivers
 
 ---
