@@ -5,7 +5,7 @@ A comprehensive collection of combinational logic circuits, arithmetic units, co
 ---
 
 ## How to Run & Simulate Live
-1. Download and install **[Logisim-evolution](https://github.com)** (v3.8+ or v5.x).
+1. Download and install **[Logisim-evolution](https://sourceforge.net/projects/logisimevolution)** (v3.8+ or v5.x).
 2. Click the green **`<> Code`** button at the top of this repository and select **Download ZIP**.
 3. Extract the downloaded ZIP folder on your computer.
 4. Open **Logisim-evolution**, go to **File → Open...**, and select any `.circ` file.
