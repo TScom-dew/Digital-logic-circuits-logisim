@@ -114,26 +114,26 @@ A comprehensive collection of combinational logic circuits, arithmetic units, co
 ### 10. Binary to Gray Code Converter
 * **File:** `10_Binary to Gray Code conversionc.circ`
 * **Description:** 4-bit Binary to Gray code converter built using cascaded XOR gates.
-![Binary to Gray Code - main](screenshots/10_Binary to gray code.png)
-![Binary to Gray Code - implementation](screenshots/10_Binary to gray code main impl..png)
+![Binary to Gray Code - main](screenshots/10_Binary_to_gray_code.png)
+![Binary to Gray Code - implementation](screenshots/10_Binary_to_gray_code_main_impl.png)
 
 ---
 
 ### 11. Decoder Implementation
 * **File:** `11-Decoder Implementation.circ`
 * **Description:** Combinational decoder circuit mapping $n$-bit binary inputs to $2^n$ active output lines.
-![Decoder Implementation](screenshots/11- Decoder impl..png)
+![Decoder Implementation](screenshots/11_Decoder_impl.png)
 
 ---
 
 ### 12. Full Adder using Decoder
 * **File:** `12-Full Adder using Decoder circuit.circ`
 * **Description:** Realization of a 1-bit Full Adder using a 3-to-8 line decoder and OR gates for minterm summation (`Sum = Σm(1,2,4,7)`, `Cout = Σm(3,5,6,7)`).
-![Full Adder using Decoder](screenshots/12 -Full_adder impl using Decoder.png)
+![Full Adder using Decoder](screenshots/12_Full_adder_impl_using_Decoder.png)
 
 ---
 
 ### 13. BCD to 7-Segment Display Project
 * **File:** `BCD to 7 segment display project.circ`
 * **Description:** Drives a 7-segment LED display (`a`–`g`) to render decimal digits `0`–`9` from 4-bit BCD inputs.
-![BCD to 7-Segment Display](screenshots/13.png)
+![BCD to 7-Segment Display](screenshots/13_BCD_to_seven_segment.png)
