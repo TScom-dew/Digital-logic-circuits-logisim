@@ -48,78 +48,88 @@ A comprehensive collection of combinational logic circuits, arithmetic units, co
 ### 02. Universal & Other Logic Gates
 * **File:** `02_Other_gates.circ`
 * **Description:** Implementation of NAND, NOR, XOR, and XNOR gates.
-![Other Logic Gates](screenshots/02.png)
+![Other Logic Gates](screenshots/02_Other_gates.png)
 
 ---
 
 ### 03. Half Adder
 * **File:** `03-Half Adder.circ`
 * **Description:** 1-bit Half Adder implemented using both the built-in Arithmetic block and basic logic gates across subcircuits.
-![Half Adder - Implementation 1](screenshots/03_1.png)
-![Half Adder - Implementation 2](screenshots/03_2.png)
+![Half Adder - main](screenshots/03_Half_adder__main.png)
+![Half Adder - Implementation 1](screenshots/03_Half_adder_im01.png)
+![Half Adder - Implementation 2](screenshots/03_Half_Adder_im02.png)
 
 ---
 
 ### 04. Full Adder
 * **File:** `04 - Full Adder.circ`
 * **Description:** 1-bit Full Adder computing `Sum` and `Carry-Out` from three 1-bit inputs (`A`, `B`, `Cin`).
-![Full Adder](screenshots/04.png)
+![Full Adder - main](screenshots/04_Full_Adder__main.png)
+![Full Adder - Implementation 1](screenshots/04_FULL_adder_im01.png)
+![Full Adder - Implementation 2](screenshots/04_Full_Adder_im02.png)
 
 ---
 
 ### 05. Half Subtractor
 * **File:** `05-Half Subtractor.circ`
 * **Description:** 1-bit Half Subtractor computing `Difference` and `Borrow`.
-![Half Subtractor](screenshots/05.png)
+![Half Subtractor - main](screenshots/05_Half_Subtractor__main.png)
+![Half Subtractor - Implementation 1](screenshots/05_Half_subtractor_im01.png)
+![Half Subtractor - Implementation 2](screenshots/05_Half_subtractor_im02.png)
 
 ---
 
 ### 06. Full Subtractor
 * **File:** `06- Full Subtractor .circ`
 * **Description:** 1-bit Full Subtractor handling `A - B - Bin` to produce `Difference` and `Borrow-Out`.
-![Full Subtractor](screenshots/06.png)
+![Full Subtractor - main](screenshots/06_Full_Sub__main.png)
+![Full Subtractor - Implementation 1](screenshots/06_Full_sutractor_im01.png)
+![Full Subtractor - Implementation 2](screenshots/06_Full_subtractor_im02.png)
+
 
 ---
 
 ### 07. BCD Adder (Version 01)
 * **File:** `07_BCD_adder_version_01.circ`
 * **Description:** 4-bit BCD Adder with correction logic (`+6` / `0110`) when the binary sum exceeds `9` (`1001`).
-![BCD Adder v1](screenshots/07.png)
+![BCD Adder v1](screenshots/07_BCD_Adder_version_01.png)
 
 ---
 
 ### 08. BCD Adder (Version 02)
 * **File:** `08_BCD_adder_version_02.circ`
 * **Description:** Alternative structural implementation of the 4-bit BCD Adder.
-![BCD Adder v2](screenshots/08.png)
+![BCD Adder v2](screenshots/08_BCD_adder_veresin_02.png)
 
 ---
 
 ### 09. Binary (BCD) to Excess-3 Code Converter
 * **File:** `09_Binary to Excess-3 code conversionl.circ`
 * **Description:** Converts a 4-bit BCD input into its self-complementing Excess-3 equivalent using both simplified K-map gate logic and a 4-bit Adder.
-![Binary to Excess-3](screenshots/09.png)
+![Binary to Excess-3-main](screenshots/09_Binary_to_Excess-3_code.png)
+![Binary to Excess-3 implementation](screenshots/09_Binary_to_excess-3_main_impl..png)
 
 ---
 
 ### 10. Binary to Gray Code Converter
 * **File:** `10_Binary to Gray Code conversionc.circ`
 * **Description:** 4-bit Binary to Gray code converter built using cascaded XOR gates.
-![Binary to Gray Code](screenshots/10.png)
+![Binary to Gray Code - main](screenshots/10_Binary to gray code.png)
+![Binary to Gray Code - implementation](screenshots/10_Binary to gray code main impl..png)
 
 ---
 
 ### 11. Decoder Implementation
 * **File:** `11-Decoder Implementation.circ`
 * **Description:** Combinational decoder circuit mapping $n$-bit binary inputs to $2^n$ active output lines.
-![Decoder Implementation](screenshots/11.png)
+![Decoder Implementation](screenshots/11- Decoder impl..png)
 
 ---
 
 ### 12. Full Adder using Decoder
 * **File:** `12-Full Adder using Decoder circuit.circ`
 * **Description:** Realization of a 1-bit Full Adder using a 3-to-8 line decoder and OR gates for minterm summation (`Sum = Σm(1,2,4,7)`, `Cout = Σm(3,5,6,7)`).
-![Full Adder using Decoder](screenshots/12.png)
+![Full Adder using Decoder](screenshots/12 -Full_adder impl using Decoder.png)
 
 ---
 
