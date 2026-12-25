@@ -41,7 +41,7 @@ A comprehensive collection of combinational logic circuits, arithmetic units, co
 ### 01. Basic Logic Gates
 * **File:** `01_Basic_gates.circ`
 * **Description:** Implementation and truth-table verification of AND, OR, and NOT gates.
-![Basic Logic Gates](screenshots/01.png)
+![Basic Logic Gates](screenshots/01_Basic_gates.png)
 
 ---
 
